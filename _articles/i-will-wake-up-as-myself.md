@@ -118,6 +118,7 @@ I live in the house where I grew up. Everything here smells of salt and engine o
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-text/">Full text of episode one →</a></p>
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-text-2/">Full text of episode two →</a></p>
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-symbolism/">Symbolism in the film: what lies behind the spark plugs, the notebook and the hurricane →</a></p>
+<p class="ep-src">A short video breakdown (11 minutes): <a href="https://youtu.be/wEBXCscPwOg">watch on YouTube</a></p>
 
 ---
 

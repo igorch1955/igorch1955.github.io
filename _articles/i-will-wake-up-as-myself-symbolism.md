@@ -18,7 +18,7 @@ description: "What lies behind the scenes of the film “I Will Wake Up as Mysel
 
 ## Before you read
 
-This text is best read after watching. It does not retell the plot. It is about what stands behind the scenes: why the frame holds spark plugs, a notebook, voice messages and a hurricane. Both episodes are on the <a href="/articles/i-will-wake-up-as-myself/">film page</a>.
+This text is best read after watching. It does not retell the plot. It is about what stands behind the scenes: why the frame holds spark plugs, a notebook, voice messages and a hurricane. Both episodes are on the <a href="/articles/i-will-wake-up-as-myself/">film page</a>. There is also a short <a href="https://youtu.be/wEBXCscPwOg">video breakdown on YouTube</a> (11 minutes).
 
 The film speaks quietly and does not explain itself. That is the author’s choice: the viewer is meant to think while listening. But many details are easy to miss. This essay is for those who watched, felt that there was a thought behind the story, and could not quite catch it.
 
