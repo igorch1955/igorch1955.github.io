@@ -57,8 +57,8 @@ Below are both episodes of the film. The full texts of both episodes and an essa
 
 <p class="ep-basis">Based on the core ideas of the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.</p>
 
-<div class="ep-video"><iframe src="https://www.youtube-nocookie.com/embed/-2jqFcw3fn4" title="I Will Wake Up as Myself. Episode 1: The Missed Call" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">18 minutes · English subtitles available · <a href="https://youtu.be/-2jqFcw3fn4">watch on YouTube</a></p>
+<div class="ep-video"><iframe src="https://www.youtube-nocookie.com/embed/Xo1Ahvptlu4" title="I Will Wake Up as Myself. Episode 1: The Missed Call" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<p class="ep-src">18 minutes · English subtitles available · <a href="https://youtu.be/Xo1Ahvptlu4">watch on YouTube</a></p>
 </div>
 
 <div class="ep">
@@ -73,15 +73,15 @@ Below are both episodes of the film. The full texts of both episodes and an essa
 
 <p class="ep-basis">Based on the core ideas of the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.</p>
 
-<div class="ep-video"><iframe src="https://www.youtube-nocookie.com/embed/OV1mDFEXqJ8" title="I Will Wake Up as Myself. Episode 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">22 minutes · English subtitles available · <a href="https://youtu.be/OV1mDFEXqJ8">watch on YouTube</a></p>
+<div class="ep-video"><iframe src="https://www.youtube-nocookie.com/embed/hOZulyMjHes" title="I Will Wake Up as Myself. Episode 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<p class="ep-src">22 minutes · English subtitles available · <a href="https://youtu.be/hOZulyMjHes">watch on YouTube</a></p>
 </div>
 
 <p class="ep-src">Both episodes on YouTube: <a href="https://www.youtube.com/@IgorShakhanovFilm">@IgorShakhanovFilm</a>. The original Russian version is on the <a href="/articles/ya-obyazatelno-prosnus-soboy/">Russian page</a>.</p>
 
 <script type="application/ld+json">
-[{"@context":"https://schema.org","@type":"VideoObject","name":"I Will Wake Up as Myself. Episode 1: The Missed Call","description":"A young woman from Key West, after her father's death, begins to record her life in the hope of one day continuing it. Transhumanism, mind uploading, digital immortality. Based on the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep1-sunset.jpg","uploadDate":"2026-11-26","duration":"PT18M8S","embedUrl":"https://www.youtube.com/embed/-2jqFcw3fn4","contentUrl":"https://youtu.be/-2jqFcw3fn4","inLanguage":"en","author":{"@type":"Person","name":"Igor Shakhanov"}},
- {"@context":"https://schema.org","@type":"VideoObject","name":"I Will Wake Up as Myself. Episode 2","description":"A hurricane, twenty years of life, a conversation with her own copy and an archive found a hundred years later. What is the difference between a copy and a person? Based on the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep2-city.jpg","uploadDate":"2026-11-26","duration":"PT22M26S","embedUrl":"https://www.youtube.com/embed/OV1mDFEXqJ8","contentUrl":"https://youtu.be/OV1mDFEXqJ8","inLanguage":"en","author":{"@type":"Person","name":"Igor Shakhanov"}}]
+[{"@context":"https://schema.org","@type":"VideoObject","name":"I Will Wake Up as Myself. Episode 1: The Missed Call","description":"A young woman from Key West, after her father's death, begins to record her life in the hope of one day continuing it. Transhumanism, mind uploading, digital immortality. Based on the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep1-sunset.jpg","uploadDate":"2026-12-04","duration":"PT18M29S","embedUrl":"https://www.youtube.com/embed/Xo1Ahvptlu4","contentUrl":"https://youtu.be/Xo1Ahvptlu4","inLanguage":"en","author":{"@type":"Person","name":"Igor Shakhanov"}},
+ {"@context":"https://schema.org","@type":"VideoObject","name":"I Will Wake Up as Myself. Episode 2","description":"A hurricane, twenty years of life, a conversation with her own copy and an archive found a hundred years later. What is the difference between a copy and a person? Based on the book «Project Causa Sui: A Foundation for Transhumanism» by Igor Shakhanov.","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep2-city.jpg","uploadDate":"2026-12-04","duration":"PT22M48S","embedUrl":"https://www.youtube.com/embed/hOZulyMjHes","contentUrl":"https://youtu.be/hOZulyMjHes","inLanguage":"en","author":{"@type":"Person","name":"Igor Shakhanov"}}]
 </script>
 
 ## Film texts
@@ -118,7 +118,7 @@ I live in the house where I grew up. Everything here smells of salt and engine o
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-text/">Full text of episode one →</a></p>
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-text-2/">Full text of episode two →</a></p>
 <p class="more-link"><a href="/articles/i-will-wake-up-as-myself-symbolism/">Symbolism in the film: what lies behind the spark plugs, the notebook and the hurricane →</a></p>
-<p class="ep-src">A short video breakdown (11 minutes): <a href="https://youtu.be/wEBXCscPwOg">watch on YouTube</a></p>
+<p class="ep-src">A short video breakdown (11 minutes): <a href="https://youtu.be/R14XhKdl_v8">watch on YouTube</a></p>
 
 ---
 

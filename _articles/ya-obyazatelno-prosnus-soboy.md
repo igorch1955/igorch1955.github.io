@@ -58,7 +58,7 @@ description: "Фильм в двух сериях о девушке с Кей В
 <p class="ep-basis">Сюжет опирается на основные положения книги Игоря Шаханова (Igor Shakhanov) «Project Causa Sui: A Foundation for Transhumanism».</p>
 
 <div class="ep-video"><iframe src="https://dzen.ru/embed/oR0bxlMgRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 1" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">18 минут · <a href="https://dzen.ru/video/watch/6b06da321991372a3932c3e4">смотреть на Дзене</a> · <a href="https://youtu.be/mzRmvsBZ1sg">смотреть на YouTube</a> (с русскими субтитрами)</p>
+<p class="ep-src">18 минут · <a href="https://dzen.ru/video/watch/6b06da321991372a3932c3e4">смотреть на Дзене</a> · <a href="https://youtu.be/0YA-4hG9cFo">смотреть на YouTube</a> (с русскими субтитрами)</p>
 </div>
 
 <div class="ep">
@@ -74,7 +74,7 @@ description: "Фильм в двух сериях о девушке с Кей В
 <p class="ep-basis">Сюжет опирается на основные положения книги Игоря Шаханова (Igor Shakhanov) «Project Causa Sui: A Foundation for Transhumanism».</p>
 
 <div class="ep-video"><iframe src="https://dzen.ru/embed/oR0bIrcgRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 2" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">21 минута · <a href="https://dzen.ru/video/watch/6b06e1bf412ff90ddd4f71c1">смотреть на Дзене</a> · <a href="https://youtu.be/abJcdbjzVqg">смотреть на YouTube</a> (с русскими субтитрами)</p>
+<p class="ep-src">21 минута · <a href="https://dzen.ru/video/watch/6b06e1bf412ff90ddd4f71c1">смотреть на Дзене</a> · <a href="https://youtu.be/N6GOZ0ci_6s">смотреть на YouTube</a> (с русскими субтитрами)</p>
 </div>
 
 <p class="ep-src">Обе серии на YouTube: <a href="https://www.youtube.com/@IgorShakhanovFilm">@IgorShakhanovFilm</a>. Английская версия фильма — на <a href="/articles/i-will-wake-up-as-myself/">английской странице</a>.</p>
@@ -118,7 +118,7 @@ description: "Фильм в двух сериях о девушке с Кей В
 <p class="more-link"><a href="/articles/ya-obyazatelno-prosnus-soboy-tekst/">Полный текст первой серии →</a></p>
 <p class="more-link"><a href="/articles/ya-obyazatelno-prosnus-soboy-tekst-2/">Полный текст второй серии →</a></p>
 <p class="more-link"><a href="/articles/ya-obyazatelno-prosnus-soboy-simvolizm/">Символизм в фильме: что стоит за свечами, тетрадью и ураганом →</a></p>
-<p class="ep-src">Короткий видео-разбор (10 минут): <a href="https://youtu.be/uhIApvmtgLg">смотреть на YouTube</a></p>
+<p class="ep-src">Короткий видео-разбор (10 минут): <a href="https://youtu.be/SGy3NCBtCN8">смотреть на YouTube</a></p>
 
 ---
 
