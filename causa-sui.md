@@ -80,14 +80,19 @@ The ideas of the project are also told as a story — the two-episode film *I Wi
 
 - [Episode 1 on YouTube](https://youtu.be/Xo1Ahvptlu4) · [Episode 2 on YouTube](https://youtu.be/hOZulyMjHes)
 - [The film page](/articles/i-will-wake-up-as-myself/) — both episodes, the full text and an essay on its symbolism
+- [Film breakdown on YouTube](https://youtu.be/R14XhKdl_v8) — the symbols and meaning of the film in ten minutes
 
 ## Further Reading
 
-Books on Amazon:
+The shortest way into the theory — a few pages:
 
-- Book 1 — [“A Theory of the Origin of Subjecthood”](https://www.amazon.com/dp/B0HBQB7JC4)
-- Book 2 — [“A Foundation for Transhumanism”](https://www.amazon.com/dp/B0H6M6G5VG)
-- Book 3 — [“Paths of Implementation”](https://www.amazon.com/dp/B0HN52WR86)
+- [Project Causa Sui: Key Concepts](https://doi.org/10.5281/zenodo.23833942) — the postulates, the core concepts with chapter pointers, and what the theory does not claim ([PhilArchive](https://philpapers.org/rec/SHAPCS-8))
+
+Books — on Amazon, and in full, open access, on PhilArchive:
+
+- Book 1 — “Project Causa Sui: A Theory of the Origin of Subjecthood”: [Amazon](https://www.amazon.com/dp/B0HBQB7JC4) · [PhilArchive](https://philpapers.org/rec/SHAPCS-5)
+- Book 2 — “Project Causa Sui: A Foundation for Transhumanism”: [Amazon](https://www.amazon.com/dp/B0H6M6G5VG) · [PhilArchive](https://philpapers.org/rec/SHAPCS-6)
+- Book 3 — “Project Causa Sui: Paths of Implementation”: [Amazon](https://www.amazon.com/dp/B0HN52WR86) · [PhilArchive](https://philpapers.org/rec/SHAPCS-7)
 
 English preprints on Zenodo:
 
@@ -100,7 +105,13 @@ The simulated world program and its description:
 
 - [igorch1955.github.io/stand/](/stand/)
 
-*The books were written in collaboration with the AI Claude (Anthropic): it carried out the routine part of the work — cross-checking, calculations, the program, repeated rewriting of the text. The theory, its postulates and decisions are the author’s.*
+Where the theme goes next — can a person be “sent” over a distance:
+
+- [Is Teleportation Real?](/articles/is-teleportation-real/)
+
+**[Site map](/site-map/)** — all the works on one page: books, preprints, articles, the film and its YouTube videos, the author’s profiles.
+
+*The books were written with the participation of the AI Claude (Anthropic): it carried out the routine part of the work — cross-checking, calculations, the program, repeated rewriting of the text. The theory, its postulates and decisions are the author’s.*
 
 Igor Shakhanov
 

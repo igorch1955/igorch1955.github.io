@@ -80,14 +80,25 @@ translation_label: "English version"
 
 - [Серия 1 на YouTube](https://youtu.be/0YA-4hG9cFo) · [Серия 2 на YouTube](https://youtu.be/N6GOZ0ci_6s)
 - [Страница фильма](/articles/ya-obyazatelno-prosnus-soboy/) — обе серии, полный текст и статья о символизме
+- [Разбор фильма на YouTube](https://youtu.be/SGy3NCBtCN8) — символы и смысл фильма за десять минут
 
 ## Где прочитать подробнее
+
+Самый короткий путь в теорию — несколько страниц (англ.):
+
+- [Project Causa Sui: Key Concepts](https://doi.org/10.5281/zenodo.23833942) — постулаты, основные понятия со ссылками на главы, чего теория не утверждает ([PhilArchive](https://philpapers.org/rec/SHAPCS-8))
 
 Книги на Литрес:
 
 - Книга 1 — [«Теория возникновения субъектности»](https://www.litres.ru/book/igor-shahanov/proekt-causa-sui-74198347/)
 - Книга 2 — [«Базис трансгуманизма»](https://www.litres.ru/book/igor-shahanov/proekt-causa-sui-bazis-transgumanizma-chast-ii-74242204/)
 - Книга 3 — [«Пути реализации»](https://www.litres.ru/book/igor-shahanov/proekt-causa-sui-puti-realizatsii-chast-iii-74630959/)
+
+Английские издания — на Amazon и в открытом доступе, целиком, на PhilArchive:
+
+- Книга 1 — «Project Causa Sui: A Theory of the Origin of Subjecthood»: [Amazon](https://www.amazon.com/dp/B0HBQB7JC4) · [PhilArchive](https://philpapers.org/rec/SHAPCS-5)
+- Книга 2 — «Project Causa Sui: A Foundation for Transhumanism»: [Amazon](https://www.amazon.com/dp/B0H6M6G5VG) · [PhilArchive](https://philpapers.org/rec/SHAPCS-6)
+- Книга 3 — «Project Causa Sui: Paths of Implementation»: [Amazon](https://www.amazon.com/dp/B0HN52WR86) · [PhilArchive](https://philpapers.org/rec/SHAPCS-7)
 
 Англоязычные препринты на Zenodo:
 
@@ -100,7 +111,13 @@ translation_label: "English version"
 
 - [igorch1955.github.io/stand/](/stand/)
 
-*Книги написаны в соавторстве с ИИ Claude (Anthropic): рутинную часть работы — сверку, расчёты, программу, многократную переработку текста — выполнял он. Теория, её постулаты и решения — авторские.*
+Продолжение темы — можно ли «переслать» человека на расстояние:
+
+- [Is Teleportation Real?](/articles/is-teleportation-real/) (англ.)
+
+**[Карта сайта](/site-map/)** — все работы на одной странице: книги, препринты, статьи, фильм и ролики на YouTube, профили автора.
+
+*Книги написаны при участии ИИ Claude (Anthropic): рутинную часть работы — сверку, расчёты, программу, многократную переработку текста — выполнял он. Теория, её постулаты и решения — авторские.*
 
 Игорь Шаханов
 
