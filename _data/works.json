@@ -1,6 +1,21 @@
 {
   "papers": [
     {
+      "kicker": "Causa Sui · Key Concepts · start here",
+      "title": "Project Causa Sui: Key Concepts",
+      "description": "The whole theory on a few pages: the postulates, the core concepts in alphabetical order with cross-references and chapter pointers, what the theory does not claim, and where to read more. The shortest way into the project.",
+      "links": [
+        {
+          "label": "Zenodo · DOI 10.5281/zenodo.23833942",
+          "url": "https://doi.org/10.5281/zenodo.23833942"
+        },
+        {
+          "label": "PhilPapers / PhilArchive",
+          "url": "https://philpapers.org/rec/SHAPCS-8"
+        }
+      ]
+    },
+    {
       "kicker": "2026 · Preprint",
       "title": "Subjectivity Before Personal Identity: A Missing Foundation in the Debate on Transhumanism",
       "description": "Argues that the debate on mind uploading — including Ralph Weir's influential critique of transhumanism — presupposes that a digital system can be a subject, without establishing the conditions under which this holds.",
@@ -101,6 +116,52 @@
         {
           "label": "Code, data, algorithm · RU / EN",
           "url": "/stand/"
+        }
+      ]
+    }
+  ],
+  "film": [
+    {
+      "kicker": "Film · two episodes · English and Russian",
+      "title": "I Will Wake Up as Myself · Я обязательно проснусь собой",
+      "description": "A young woman from Key West records her life so that one day a copy of her can continue it. Twenty years, a hurricane, a conversation with her own copy, and an archive opened a hundred years later. Why a perfect copy is not you — the ideas of the book «Project Causa Sui: A Foundation for Transhumanism» as a story.",
+      "cover": "covers/thumb-wake-up.jpg",
+      "links": [
+        {
+          "label": "About the film · texts · symbolism",
+          "url": "/articles/i-will-wake-up-as-myself/"
+        },
+        {
+          "label": "YouTube EN: Episode 1",
+          "url": "https://youtu.be/Xo1Ahvptlu4"
+        },
+        {
+          "label": "Episode 2",
+          "url": "https://youtu.be/hOZulyMjHes"
+        },
+        {
+          "label": "Breakdown",
+          "url": "https://youtu.be/R14XhKdl_v8"
+        },
+        {
+          "label": "О фильме (RU)",
+          "url": "/articles/ya-obyazatelno-prosnus-soboy/"
+        },
+        {
+          "label": "YouTube RU: Серия 1",
+          "url": "https://youtu.be/0YA-4hG9cFo"
+        },
+        {
+          "label": "Серия 2",
+          "url": "https://youtu.be/N6GOZ0ci_6s"
+        },
+        {
+          "label": "Разбор",
+          "url": "https://youtu.be/SGy3NCBtCN8"
+        },
+        {
+          "label": "Channel @IgorShakhanovFilm",
+          "url": "https://www.youtube.com/@IgorShakhanovFilm"
         }
       ]
     }

@@ -160,6 +160,12 @@
       {% include work.html work=w %}
       {%- endfor %}
       {%- endif %}
+      {%- if site.data.works.film.size > 0 %}
+      <div class="subsection-heading">Film</div>
+      {%- for w in site.data.works.film %}
+      {% include work.html work=w %}
+      {%- endfor %}
+      {%- endif %}
       {%- if site.data.works.books.size > 0 %}
       <div class="subsection-heading">Books</div>
       {%- for w in site.data.works.books %}
@@ -183,6 +189,18 @@
       <div class="contact-item">
         <dt>Amazon Author Page</dt>
         <dd><a href="https://www.amazon.com/author/igorshakhanov" target="_blank" rel="noopener">amazon.com/author/igorshakhanov</a></dd>
+      </div>
+      <div class="contact-item">
+        <dt>Google Scholar</dt>
+        <dd><a href="https://scholar.google.com/citations?user=8KIO9_4AAAAJ" target="_blank" rel="noopener">Igor Shakhanov</a></dd>
+      </div>
+      <div class="contact-item">
+        <dt>PhilPeople</dt>
+        <dd><a href="https://philpeople.org/profiles/igor-shakhanov" target="_blank" rel="noopener">philpeople.org/profiles/igor-shakhanov</a></dd>
+      </div>
+      <div class="contact-item">
+        <dt>YouTube</dt>
+        <dd><a href="https://www.youtube.com/@IgorShakhanovFilm" target="_blank" rel="noopener">@IgorShakhanovFilm</a></dd>
       </div>
       <div class="contact-item">
         <dt>Location</dt>
