@@ -23,7 +23,7 @@
   "description": {{ desc | strip | jsonify }},
   "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
   "url": "{{ page.url | absolute_url }}",
-  "author": { "@type": "Person", "name": "Igor Shakhanov", "url": "{{ '/' | absolute_url }}" }
+  "author": { "@type": "Person", "@id": "https://igorch1955.github.io/#person", "name": "Igor Shakhanov", "url": "{{ '/' | absolute_url }}" }
 }
 </script>
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">

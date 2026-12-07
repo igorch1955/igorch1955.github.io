@@ -1,0 +1,81 @@
+---
+permalink: /site-map/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site map — Igor Shakhanov · Project Causa Sui</title>
+<meta name="description" content="All pages, books, films and profiles of Igor Shakhanov in one place: Project Causa Sui, the film «I Will Wake Up as Myself» / «Я обязательно проснусь собой», the simulated world, articles, YouTube.">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="Site map — Igor Shakhanov">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+<style>
+  .wrap{ padding-top:64px; padding-bottom:100px; max-width:760px; }
+  .back-link{ font-family:'JetBrains Mono', monospace; font-size:.78rem; color:var(--ink-dim); display:inline-block; margin-bottom:40px; }
+  .back-link:hover{ color:var(--gold); }
+  h1{ font-family:'Fraunces', serif; font-weight:500; font-size:clamp(1.9rem,4.4vw,2.7rem); line-height:1.15; margin:0 0 36px 0; }
+  h2{ font-family:'Fraunces', serif; font-weight:500; font-size:1.25rem; margin:40px 0 12px; }
+  ul{ margin:0; padding-left:1.1em; line-height:1.75; }
+  .note{ color:var(--ink-dim); font-size:.9em; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back-link" href="{{ '/' | relative_url }}">← igorch1955.github.io</a>
+  <div class="section-label">— Site map · Карта сайта</div>
+  <h1>Everything in one place</h1>
+
+  <h2>Project Causa Sui</h2>
+  <ul>
+    <li><a href="/causa-sui/">About Project Causa Sui — for readers who don't do philosophy</a></li>
+    <li><a href="/ru/causa-sui/">О проекте Causa Sui (по-русски)</a></li>
+    <li><a href="/stand/">Causa Sui: the simulated world / условный мир</a> — <a href="/stand/docs/algorithm_en.html">algorithm</a> · <a href="/stand/docs/algorithm_ru.html">алгоритм</a></li>
+  </ul>
+
+  <h2>Books</h2>
+  <ul>
+    <li><a href="https://www.amazon.com/dp/B0HBQB7JC4">Project Causa Sui: A Theory of the Origin of Subjecthood</a></li>
+    <li><a href="https://www.amazon.com/dp/B0H6M6G5VG">Project Causa Sui: A Foundation for Transhumanism</a> (<a href="https://doi.org/10.5281/zenodo.21641230">preprint</a>)</li>
+    <li><a href="https://www.amazon.com/dp/B0HN52WR86">Project Causa Sui: Paths of Implementation</a></li>
+  </ul>
+
+  <h2>Film «I Will Wake Up as Myself» / «Я обязательно проснусь собой»</h2>
+  <ul>
+    <li><a href="/articles/i-will-wake-up-as-myself/">I Will Wake Up as Myself — Episodes 1 and 2</a> · <a href="/articles/i-will-wake-up-as-myself-text/">Episode 1 text</a> · <a href="/articles/i-will-wake-up-as-myself-text-2/">Episode 2 text</a></li>
+    <li><a href="/articles/i-will-wake-up-as-myself-symbolism/">Symbolism in the film</a></li>
+    <li><a href="/articles/ya-obyazatelno-prosnus-soboy/">Я обязательно проснусь собой — серии 1 и 2</a> · <a href="/articles/ya-obyazatelno-prosnus-soboy-tekst/">текст серии 1</a> · <a href="/articles/ya-obyazatelno-prosnus-soboy-tekst-2/">текст серии 2</a></li>
+    <li><a href="/articles/ya-obyazatelno-prosnus-soboy-simvolizm/">Символизм в фильме</a></li>
+  </ul>
+
+  <h2>On YouTube · <a href="https://www.youtube.com/@IgorShakhanovFilm">@IgorShakhanovFilm</a></h2>
+  <ul>
+    <li>EN: <a href="https://youtu.be/Xo1Ahvptlu4">Episode 1: The Missed Call</a> · <a href="https://youtu.be/hOZulyMjHes">Episode 2</a> · <a href="https://youtu.be/R14XhKdl_v8">Film breakdown</a></li>
+    <li>RU: <a href="https://youtu.be/0YA-4hG9cFo">Серия 1. Пропущенный звонок</a> · <a href="https://youtu.be/N6GOZ0ci_6s">Серия 2</a> · <a href="https://youtu.be/SGy3NCBtCN8">Разбор фильма</a></li>
+  </ul>
+
+  <h2>Articles</h2>
+  <ul>
+    {%- for a in site.articles %}
+    {%- unless a.slug contains "wake-up" or a.slug contains "prosnus" or a.url contains "wake-up" or a.url contains "prosnus" %}
+    <li><a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>
+    {%- endunless %}
+    {%- endfor %}
+    <li><a href="/archive/">Archive — all essays with annotations</a></li>
+  </ul>
+
+  <h2>Profiles</h2>
+  <ul>
+    <li><a href="https://orcid.org/0009-0004-1150-3639">ORCID 0009-0004-1150-3639</a></li>
+    <li><a href="https://openalex.org/authors/A5141205128">OpenAlex</a></li>
+    <li><a href="https://www.amazon.com/author/igorshakhanov">Amazon author page</a></li>
+    <li><a href="https://www.goodreads.com/author/show/71464536.Igor_Shakhanov">Goodreads</a></li>
+    <li><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Shakhanov%2C%20Igor%22">Zenodo</a></li>
+    <li><a href="https://www.youtube.com/@IgorShakhanovFilm">YouTube</a></li>
+  </ul>
+</main>
+</body>
+</html>
