@@ -57,8 +57,8 @@ description: "Фильм в двух сериях о девушке с Кей В
 
 <p class="ep-basis">Сюжет опирается на основные положения книги Игоря Шаханова (Igor Shakhanov) «Project Causa Sui: A Foundation for Transhumanism».</p>
 
-<div class="ep-video"><iframe src="https://dzen.ru/embed/oR0bxlMgRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 1" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">18 минут · <a href="https://dzen.ru/video/watch/6b06da321991372a3932c3e4">смотреть на Дзене</a> · <a href="https://youtu.be/0YA-4hG9cFo">смотреть на YouTube</a> (с русскими субтитрами)</p>
+<div class="ep-video"><iframe src="https://dzen.ru/embed/oR0YeRPYRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 1" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
+<p class="ep-src">18 минут · <a href="https://dzen.ru/video/watch/6b16c21787aa717f7db9608b">смотреть на Дзене</a> · <a href="https://youtu.be/0YA-4hG9cFo">смотреть на YouTube</a> (с русскими субтитрами)</p>
 </div>
 
 <div class="ep">
@@ -73,15 +73,15 @@ description: "Фильм в двух сериях о девушке с Кей В
 
 <p class="ep-basis">Сюжет опирается на основные положения книги Игоря Шаханова (Igor Shakhanov) «Project Causa Sui: A Foundation for Transhumanism».</p>
 
-<div class="ep-video"><iframe src="https://dzen.ru/embed/oR0bIrcgRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 2" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
-<p class="ep-src">21 минута · <a href="https://dzen.ru/video/watch/6b06e1bf412ff90ddd4f71c1">смотреть на Дзене</a> · <a href="https://youtu.be/N6GOZ0ci_6s">смотреть на YouTube</a> (с русскими субтитрами)</p>
+<div class="ep-video"><iframe src="https://dzen.ru/embed/oR0bZR_YRAAA?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" title="Я обязательно проснусь собой. Серия 2" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe></div>
+<p class="ep-src">21 минута · <a href="https://dzen.ru/video/watch/6b16c32678d11152f4c5c18b">смотреть на Дзене</a> · <a href="https://youtu.be/N6GOZ0ci_6s">смотреть на YouTube</a> (с русскими субтитрами)</p>
 </div>
 
 <p class="ep-src">Обе серии на YouTube: <a href="https://www.youtube.com/@IgorShakhanovFilm">@IgorShakhanovFilm</a>. Английская версия фильма — на <a href="/articles/i-will-wake-up-as-myself/">английской странице</a>.</p>
 
 <script type="application/ld+json">
-[{"@context":"https://schema.org","@type":"VideoObject","name":"Я обязательно проснусь собой. Серия 1","description":"Фильм о молодой девушке с Кей Веста, которая после гибели отца начинает записывать свою жизнь в надежде однажды её продолжить. Трансгуманизм, загрузка сознания, цифровое бессмертие. По книге Igor Shakhanov «Project Causa Sui: A Foundation for Transhumanism».","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep1-sunset.jpg","uploadDate":"2026-11-25","duration":"PT18M9S","embedUrl":"https://dzen.ru/embed/oR0bxlMgRAAA","inLanguage":"ru","author":{"@type":"Person","@id":"https://igorch1955.github.io/#person","name":"Igor Shakhanov","url":"https://igorch1955.github.io/"}},
- {"@context":"https://schema.org","@type":"VideoObject","name":"Я обязательно проснусь собой. Серия 2","description":"Ураган, двадцать лет жизни, разговор с собственной копией и архив, найденный через сто лет. Чем копия отличается от человека? По книге Igor Shakhanov «Project Causa Sui: A Foundation for Transhumanism».","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep2-city.jpg","uploadDate":"2026-11-25","duration":"PT21M32S","embedUrl":"https://dzen.ru/embed/oR0bIrcgRAAA","inLanguage":"ru","author":{"@type":"Person","@id":"https://igorch1955.github.io/#person","name":"Igor Shakhanov","url":"https://igorch1955.github.io/"}}]
+[{"@context":"https://schema.org","@type":"VideoObject","name":"Я обязательно проснусь собой. Серия 1","description":"Фильм о молодой девушке с Кей Веста, которая после гибели отца начинает записывать свою жизнь в надежде однажды её продолжить. Трансгуманизм, загрузка сознания, цифровое бессмертие. По книге Igor Shakhanov «Project Causa Sui: A Foundation for Transhumanism».","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep1-sunset.jpg","uploadDate":"2026-12-07","duration":"PT18M31S","embedUrl":"https://dzen.ru/embed/oR0YeRPYRAAA","inLanguage":"ru","author":{"@type":"Person","@id":"https://igorch1955.github.io/#person","name":"Igor Shakhanov","url":"https://igorch1955.github.io/"}},
+ {"@context":"https://schema.org","@type":"VideoObject","name":"Я обязательно проснусь собой. Серия 2","description":"Ураган, двадцать лет жизни, разговор с собственной копией и архив, найденный через сто лет. Чем копия отличается от человека? По книге Igor Shakhanov «Project Causa Sui: A Foundation for Transhumanism».","thumbnailUrl":"https://igorch1955.github.io/media/wake-up/ep2-city.jpg","uploadDate":"2026-12-07","duration":"PT21M55S","embedUrl":"https://dzen.ru/embed/oR0bZR_YRAAA","inLanguage":"ru","author":{"@type":"Person","@id":"https://igorch1955.github.io/#person","name":"Igor Shakhanov","url":"https://igorch1955.github.io/"}}]
 </script>
 
 ## Тексты фильма
