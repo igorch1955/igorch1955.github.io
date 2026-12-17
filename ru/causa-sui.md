@@ -84,9 +84,9 @@ translation_label: "English version"
 
 ## Где прочитать подробнее
 
-Самый короткий путь в теорию — несколько страниц (англ.):
+Самый короткий путь в теорию — несколько страниц:
 
-- [Project Causa Sui: Key Concepts](https://doi.org/10.5281/zenodo.23833942) — постулаты, основные понятия со ссылками на главы, чего теория не утверждает ([PhilArchive](https://philpapers.org/rec/SHAPCS-8))
+- [«Основные понятия»](/files/Project_Causa_Sui_Key_Concepts_v5_RU.pdf) (PDF) — постулаты, основные понятия со ссылками на главы, чего теория не утверждает · [English version](https://doi.org/10.5281/zenodo.23833942)
 
 Книги на Литрес:
 

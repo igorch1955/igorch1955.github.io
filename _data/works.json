@@ -1,7 +1,7 @@
 {
   "papers": [
     {
-      "kicker": "Causa Sui · Key Concepts · start here",
+      "kicker": "Causa Sui · Key Concepts · start here · Version 5, December 2026",
       "title": "Project Causa Sui: Key Concepts",
       "description": "The whole theory on a few pages: the postulates, the core concepts in alphabetical order with cross-references and chapter pointers, what the theory does not claim, and where to read more. The shortest way into the project.",
       "links": [
@@ -12,6 +12,14 @@
         {
           "label": "PhilPapers / PhilArchive",
           "url": "https://philpapers.org/rec/SHAPCS-8"
+        },
+        {
+          "label": "PDF",
+          "url": "/files/Project_Causa_Sui_Key_Concepts_v5.pdf"
+        },
+        {
+          "label": "PDF · Русский",
+          "url": "/files/Project_Causa_Sui_Key_Concepts_v5_RU.pdf"
         }
       ]
     },

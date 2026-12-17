@@ -86,7 +86,7 @@ The ideas of the project are also told as a story — the two-episode film *I Wi
 
 The shortest way into the theory — a few pages:
 
-- [Project Causa Sui: Key Concepts](https://doi.org/10.5281/zenodo.23833942) — the postulates, the core concepts with chapter pointers, and what the theory does not claim ([PhilArchive](https://philpapers.org/rec/SHAPCS-8))
+- [Project Causa Sui: Key Concepts](https://doi.org/10.5281/zenodo.23833942) — the postulates, the core concepts with chapter pointers, and what the theory does not claim ([PhilArchive](https://philpapers.org/rec/SHAPCS-8) · [PDF](/files/Project_Causa_Sui_Key_Concepts_v5.pdf))
 
 Books — on Amazon, and in full, open access, on PhilArchive:
 
